@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Pirate TV Tower — Zero to 24/7 Broadcast Station in 5 Steps" width="860" />
+</p>
+
 # 📡 Pirate TV Tower (`pirate-tv`)
 
 **"Zero to 24/7 TV Station in 5 Steps"** — turn any folder of `.mp4` or `.mkv` movies into a synchronized, zero-CPU (`0.00%` CPU!) 24/7 public television channel.
