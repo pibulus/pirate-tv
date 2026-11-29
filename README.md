@@ -12,6 +12,9 @@ No subscriptions. No algorithms. No Tailscale homework for your friends.
 curl -fsSL https://raw.githubusercontent.com/pibulus/pirate-tv/main/tv-seed.sh | bash
 ```
 
+![Viva Palestina TV — live 24/7 synchronized station powered by Pirate TV Tower](screenshots/vivapalestina-live.png)
+*Live in the wild: [vivapalestina.tv](https://vivapalestina.tv) — 24/7 synchronized broadcast running on Pirate TV Tower.*
+
 ---
 
 ## ⚡ Why Static Clock-Synced `fMP4` Beats Live Transcoding
