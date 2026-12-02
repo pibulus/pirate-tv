@@ -2,11 +2,11 @@
   <img src="./assets/banner.svg" alt="Pirate TV Tower — Zero to 24/7 Broadcast Station in 5 Steps" width="860" />
 </p>
 
-# 📡 Pirate TV Tower (`pirate-tv`)
+# Pirate TV Tower (`pirate-tv`)
 
-**"Zero to 24/7 TV Station in 5 Steps"** — turn any folder of `.mp4` or `.mkv` movies into a synchronized, zero-CPU (`0.00%` CPU!) 24/7 public television channel.
+Turn any folder of `.mp4` or `.mkv` movies into a synchronized, 24/7 public television channel in five steps.
 
-No subscriptions. No algorithms. No Tailscale homework for your friends.
+Runs at near-zero CPU with no subscriptions, no algorithms, and no VPN setup for your friends.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/pibulus/pirate-tv/main/tv-seed.sh | bash
@@ -17,7 +17,7 @@ curl -fsSL https://raw.githubusercontent.com/pibulus/pirate-tv/main/tv-seed.sh |
 
 ---
 
-## ⚡ Why Static Clock-Synced `fMP4` Beats Live Transcoding
+## Why static clock-synced broadcasts beat live transcoding
 
 Most DIY TV tools (**Tunarr**, **ErsatzTV**) work like a private 90s cable box: when someone tunes in, they wake up your external hard drive and spin up a real-time `ffmpeg` transcoder. That rocks for 500 mixed files with 2 friends watching — and melts your CPU + home upload if 500 people click a public link.
 
@@ -28,24 +28,17 @@ Most DIY TV tools (**Tunarr**, **ErsatzTV**) work like a private 90s cable box: 
 
 ---
 
-## 🎛️ What's Inside
+## What's inside
 
-- **5-Step `figlet` + `lolcat` + `gum` Synth Wizard**: Name your station, pick a vibe, point at your movies, choose how friends tune in (`$0` instant Cloudflare Quick Tunnel, custom domain, or home Wi-Fi), and go live.
-- **6 WCAG-AA Modular Vibe Presets (`public/themes.css`)**:
-  - `🌸 kawaii` — Warm strawberry cream, bubblegum + mint, squishy bouncy pills
-  - `💚 hacker` — Neo-futurist obsidian, phosphor matrix green + cyan, razor terminal HUD
-  - `🧸 toybrut` — Soft Neo Toybrut warm paper, creamy cards, chunky tactile sepia borders
-  - `🎞️ arthouse` — Midnight Criterion darkroom, 35mm gold, editorial calm
-  - `📼 vapor` — Late-Night 1994 VHS indigo, cathode teal + Prevue amber
-  - `🫒 solidarity` — Documentary dispatch, olive-black, emerald & crimson
-  - *Preview any vibe live in your browser with `?vibe=kawaii`, `?vibe=hacker`, etc.*
+- **5-step interactive wizard:** Name your station, pick a theme, point at your movies, choose how friends tune in (free Cloudflare Quick Tunnel, custom domain, or home Wi-Fi), and go live.
+- **6 built-in themes (`public/themes.css`):** `kawaii`, `hacker`, `toybrut`, `arthouse`, `vapor`, and `solidarity` (preview any theme in the browser with `?vibe=kawaii`, `?vibe=hacker`, etc.).
 - **Keyless IMDb + Wikipedia Enrichment**: Cleans torrent filenames (`2001.A.Space.Odyssey.1968.1080p.BluRay.mp4` → *2001: A Space Odyssey*, `1968`) and pulls **IMDb `tt` badge, director, cast, and a 2-sentence plot synopsis** with **zero API keys**.
 - **Curator Booth Soul**: Preserves your hand-ordered `public/schedule.json`, supports optional `"note"` host booth intros per film, flashes a T-15s `UP NEXT` corner card before transitions, shifts daypart banners (`MATINEE DRIFT` → `PRIME FEATURE` → `VAMPIRE HOURS`), and checks your lineup for prime-time 8:00 PM rotation drift.
 - **Isolated `public/` Webroot**: Operator configs and raw `movies/` never touch the public HTTP directory.
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ```bash
 # Clone & launch interactive wizard
@@ -67,7 +60,7 @@ bash pirate-tv.sh --add-movies ~/midnight-ramen-tv
 
 ---
 
-## 🏠 Honest Note on Domains
+## Honest note on domains
 
 Domain registrars are the sleazy real-estate agents of the internet — giants like GoDaddy and Namecheap bait you with `$1.99` year-one promos and quietly renew at `$40+/yr`. Grab domains at **[Porkbun](https://porkbun.com)** or **Cloudflare Registrar** (`~$9–$11/yr`, honest renewals, free privacy), point DNS at Cloudflare's free plan, and run `./wire-domain.sh` inside your generated station.
 
